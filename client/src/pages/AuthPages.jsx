@@ -11,9 +11,8 @@ function AuthCard({ title, subtitle, children }) {
   return (
     <div className="auth-wrapper">
       <div className="card auth-card p-4">
-        <p className="text-center mb-1 fw-bold fs-4"><i className="bi bi-search-heart me-2 text-primary" aria-hidden="true" />EncuentraMe</p>
-        <h1 className="h5 text-center mb-1">{title}</h1>
-        {subtitle && <p className="text-center text-secondary small mb-3">{subtitle}</p>}
+        <h1>{title}</h1>
+        <p>{subtitle}</p>
         {children}
       </div>
     </div>
